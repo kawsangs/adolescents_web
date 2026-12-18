@@ -22,7 +22,9 @@ class CategoriesController < ApplicationController
       format.json {
         @categories = authorize Category.filter(filter_params).roots
 
-        render json: @categories
+        render json: JSON.pretty_generate(
+          ActiveModel::Serializer::CollectionSerializer.new(@categories, serializer: CategorySerializer).as_json
+        )
       }
     end
   end
