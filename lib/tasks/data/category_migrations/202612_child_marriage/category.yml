@@ -1,0 +1,130 @@
+# Run with: rails "category:migrate[202612_child_marriage]"
+# Fill in description/tag_list/image/audio as content becomes available;
+# image/audio are filenames only, looked up in this same folder
+# (lib/tasks/data/category_migrations/202612_child_marriage/).
+
+categories:
+  - code: catg_lvl_1_child_marriage
+    name: "អាពាហ៍ពិពាហ៍កុមារ"
+    parent_code:
+    description: ""
+    tag_list:
+    image: child_marriage.png
+    audio: child_marriage.mp3
+
+  - code: catg_lvl_2_tech_violence
+    name: "អំពើហិង្សាតាមរយៈបច្ចេកវិទ្យា"
+    parent_code: catg_lvl_1_child_marriage
+    description: "អំពើហិង្សាតាមរយៈបច្ចេកវិទ្យា"
+    tag_list:
+    image: tech_violence.png
+    audio: tech_violence.mp3
+
+  - code: catg_lvl_3_notification_message
+    name: "ឈុតទី១៖ សារជូនដំណឹង"
+    parent_code: catg_lvl_2_tech_violence
+    description: "សារជូនដំណឹង"
+    tag_list:
+    image: notification_message.png
+    audio: notification_message.mp3
+
+  - code: catg_lvl_3_tfgbv
+    name: "ឈុតទី២៖ អ្វីទៅ TFGBV"
+    parent_code: catg_lvl_2_tech_violence
+    description: "អ្វីទៅ TFGBV"
+    tag_list:
+    image: tfgbv.png
+    audio: tfgbv.mp3
+
+  - code: catg_lvl_3_warning_signs
+    name: "ឈុតទី៣៖ សញ្ញាព្រមានដែលយើងត្រូវប្រុងប្រយ័ត្ន"
+    parent_code: catg_lvl_2_tech_violence
+    description: "សញ្ញាព្រមានដែលយើងត្រូវប្រុងប្រយ័ត្ន"
+    tag_list:
+    image: warning_signs.png
+    audio: warning_signs.mp3
+
+  - code: catg_lvl_3_digital_traffic_signs
+    name: "ឈុតទី៤៖ ភ្លើងសញ្ញាចរាចរណ៍ឌីជីថល"
+    parent_code: catg_lvl_2_tech_violence
+    description: "ភ្លើងសញ្ញាចរាចរណ៍ឌីជីថល"
+    tag_list:
+    image: digital_traffic_signs.png
+    audio: digital_traffic_signs.mp3
+
+  - code: catg_lvl_3_safety_tips
+    name: "ឈុតទី៥៖ គន្លឹះសុវត្ថិភាព ៥យ៉ាង"
+    parent_code: catg_lvl_2_tech_violence
+    description: "គន្លឹះសុវត្ថិភាព ៥យ៉ាង"
+    tag_list:
+    image: safety_tips.png
+    audio: safety_tips.mp3
+
+  - code: catg_lvl_2_change_later
+    name: "[change later]"
+    parent_code: catg_lvl_1_child_marriage
+    description: "ការ​បន្តពូជ​ ជា​ដំណើរ​ការ​ជីវសាស្ត្រ"
+    tag_list:
+    image: change_later.png
+    audio: change_later.mp3
+
+  - code: catg_lvl_3_unknown_notification_message
+    name: "ឈុតទី១៖ សារជូនដំណឹង"
+    parent_code: catg_lvl_2_change_later
+    description: "សារជូនដំណឹង"
+    tag_list:
+    image: unknown_notification_message.png
+    audio: unknown_notification_message.mp3
+
+  - code: catg_lvl_3_child_marriage_and_tech
+    name: "ឈុតទី២៖ របត់អាពាហ៍ពិពាហ៍កុមារ និងបច្ចេកវិទ្យា"
+    parent_code: catg_lvl_2_change_later
+    description: "របត់អាពាហ៍ពិពាហ៍កុមារ និងបច្ចេកវិទ្យា"
+    tag_list:
+    image: child_marriage_and_tech.png
+    audio: child_marriage_and_tech.mp3
+
+  - code: catg_lvl_3_online_relationships
+    name: "ឈុតទី៣៖ ផ្តើមពីទំនាក់ទំនងតាមអនឡាញ"
+    parent_code: catg_lvl_2_change_later
+    description: "ផ្តើមពីទំនាក់ទំនងតាមអនឡាញ"
+    tag_list:
+    image: online_relationships.png
+    audio: online_relationships.mp3
+
+  - code: catg_lvl_3_tfcfm
+    name: "ឈុតទី៤៖ តើ TF-CEFM ជាអ្វី?"
+    parent_code: catg_lvl_2_change_later
+    description: "តើ TF-CEFM ជាអ្វី?"
+    tag_list:
+    image: tfcfm.png
+    audio: tfcfm.mp3
+
+  - code: catg_lvl_3_tech_and_child_marriage
+    name: "ឈុតទី៥៖ តើបច្ចេកវិទ្យាអាចជំរុញអាពាហ៍ពិពាហ៍វ័យកុមារយ៉ាងដូចម្តេច?"
+    parent_code: catg_lvl_2_change_later
+    description: "តើបច្ចេកវិទ្យាអាចជំរុញអាពាហ៍ពិពាហ៍វ័យកុមារយ៉ាងដូចម្តេច?"
+    tag_list:
+    image: tech_and_child_marriage.png
+    audio: tech_and_child_marriage.mp3
+
+  - code: catg_lvl_3_four_step_safety_plan
+    name: "ឈុតទី៦៖ ផែនការសុវត្ថិភាពទំាង៤ជំហាន"
+    parent_code: catg_lvl_2_change_later
+    description: "ផែនការសុវត្ថិភាពទំាង៤ជំហាន"
+    tag_list:
+    image: four_step_safety_plan.png
+    audio: four_step_safety_plan.mp3
+
+# Place the new root right after an existing one (nested-set equivalent of
+# a "display_order"). Optional - omit this key if nothing needs positioning.
+root_position:
+  code: catg_lvl_1_child_marriage # ផែនការគ្រួសារ
+  after_code: catg_lvl_1_reprod_health # សុខភាពផ្លូវភេទ
+
+# Existing categories to reparent: code => new parent code
+moves:
+  catg_lvl_2_child_marriage: catg_lvl_1_child_marriage   # អាពាហ៍ពិពាហ៍កុមារ under អាពាហ៍ពិពាហ៍កុមារ
+  catg_lvl_2_teen_pregnancy: catg_lvl_1_child_marriage # ការមានផ្ទៃពោះវ័យជំទង់ under អាពាហ៍ពិពាហ៍កុមារ
+  catg_lvl_2_prevention_to_child_marriage: catg_lvl_1_child_marriage # ការទប់ស្កាត់និងឆ្លើយតប... under អាពាហ៍ពិពាហ៍កុមារ
+  catg_lvl_2_familiy_planning: catg_lvl_1_reprod_health # ផែនការគ្រួសារ under សុខភាពផ្លូវភេទ
