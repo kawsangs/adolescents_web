@@ -1,5 +1,10 @@
 FROM ruby:3.1.2
 
+# deb.debian.org no longer serves packages for bullseye-security (EOL);
+# switch to the pinned snapshot mirror already listed (commented out) in this image's sources.list.
+RUN sed -i 's|# deb http://snapshot.debian.org|deb http://snapshot.debian.org|g; s|^deb http://deb.debian.org|# deb http://deb.debian.org|g' /etc/apt/sources.list \
+    && echo 'Acquire::Check-Valid-Until "false";' > /etc/apt/apt.conf.d/99no-check-valid-until
+
 RUN apt-get update -qq && apt-get install -y build-essential libpq-dev nodejs
 
 RUN mkdir /app
